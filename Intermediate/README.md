@@ -1,0 +1,117 @@
+# Intermediate – Practical C# development
+## Goal: Build real-world applications and understand how different components communicate.
+### Module 10: Advanced OOP concepts
+- Composition vs inheritance
+- Association, aggregation and composition
+- Dependency Injection (DI)
+- Inversion of Control (IoC)
+- SOLID principles
+  - Single Responsibility
+  - Open/Closed
+  - Liskov Substitution
+  - Interface Segregation
+  - Dependency Inversion
+- Abstract class vs interface
+- Generic classes
+- Generic methods
+- Constraints in generics
+- Delegates
+- Multicast delegates
+- Anonymous methods
+- Lambda expressions
+- Events and event handlers
+- Func, Action and Predicate
+- Extension methods
+- Anonymous types
+- Object initializers
+### Module 11: LINQ (Language Integrated Query)
+#### Must learn
+- Introduction to LINQ
+- LINQ to Objects
+- LINQ to SQL concepts
+- LINQ to XML
+- Where
+- Select
+- SelectMany
+- OrderBy and ThenBy
+- GroupBy
+- Join and GroupJoin
+- First, FirstOrDefault
+- Single, SingleOrDefault
+- Any and All
+- Count, Sum, Average, Min and Max
+- Distinct
+- Union, Intersect and Except
+- Deferred execution
+- Immediate execution
+- IQueryable vs IEnumerable
+- Expression trees
+- Lambda expressions in LINQ
+- LINQ performance optimization
+### Module 12: Collections and data structures
+- IEnumerable and IEnumerator
+- ICollection and IList
+- IDictionary
+- IEnumerable vs IQueryable
+- Generic collections
+- Concurrent collections
+- SortedList and SortedDictionary
+- LinkedList
+- ObservableCollection
+- Custom collection implementation
+- Comparers and equality comparers
+- IComparable and IComparer
+- Yield return and yield break
+### Module 13: File handling and serialization
+- File and Directory classes
+- FileInfo and DirectoryInfo
+- FileStream
+- StreamReader and StreamWriter
+- BinaryReader and BinaryWriter
+- MemoryStream
+- BufferedStream
+- Path handling
+- CSV file processing
+- XML processing
+- JSON serialization
+- XML serialization
+- Binary serialization concepts and security risks
+- DataContractSerializer
+- DataContractJsonSerializer
+- System.Text.Json vs Newtonsoft.Json
+- Large file processing
+### Module 14: Database programming with C#
+- ADO.NET architecture
+- SqlConnection
+- SqlCommand
+- SqlDataReader
+- SqlDataAdapter
+- DataSet and DataTable
+- DataRow and DataColumn
+- Stored procedure execution
+- SQL transactions
+- Parameterized queries
+- Connection pooling
+- Transaction management
+- Entity Framework 6
+- Code First
+- Database First
+- Entity relationships
+- Entity Framework migrations
+- Change tracking
+- Lazy loading vs eager loading
+- Repository pattern
+- Unit of Work pattern
+### Module 15: Asynchronous programming
+- Synchronous vs asynchronous programming
+- Task and Task
+- Task.Run
+- async and await
+- Task.WhenAll
+- Task.WhenAny
+- Task.Delay
+- Task continuation
+- CancellationToken
+- CancellationTokenSource
+- Exception handling in async methods
+- Async methods returning Task and Task
