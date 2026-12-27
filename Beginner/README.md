@@ -1,19 +1,7 @@
 # Beginner – C# fundamentals
 ## Goal: Understand the language and become comfortable writing C# programs.
-### Module 1: Introduction to C#
-- What is C#?
-- What is .NET Framework?
-- C# vs .NET vs CLR
-- .NET Framework architecture
-- CLR, CTS and CLS
-- Managed vs unmanaged code
-- Assemblies: EXE and DLL
-- JIT compilation
-- Visual Studio setup
-- Creating Console Applications
-- Understanding solution and project structure
-- Namespaces and using directives
-### Module 2: Variables and data types
+
+### Module 1: Variables and data types
 - Variables and constants
 - Value types vs reference types
 - int, long, short, decimal, double, float
@@ -26,7 +14,7 @@
 - Type conversion
 - Implicit and explicit casting
 - Boxing and unboxing
-### Module 3: Operators and expressions
+### Module 2: Operators and expressions
 - Arithmetic operators
 - Comparison operators
 - Logical operators
@@ -35,7 +23,7 @@
 - Null-coalescing operator
 - Null-conditional operator
 - Operator precedence
-### Module 4: Conditional statements and loops
+### Module 3: Conditional statements and loops
 - if, else and else-if
 - Nested if
 - switch statements
@@ -45,7 +33,7 @@
 - do-while loop
 - break and continue
 - return statement
-### Module 5: Methods and functions
+### Module 4: Methods and functions
 - Creating methods
 - Method parameters
 - Return types
@@ -57,7 +45,7 @@
 - Static methods
 - Expression-bodied members
 - Recursion
-### Module 6: Object-Oriented Programming (OOP)
+### Module 5: Object-Oriented Programming (OOP)
 #### Very important
 - Classes and objects
 - Fields and properties
@@ -77,7 +65,7 @@
 - Sealed classes
 - Partial classes
 - this and base keywords
-### Module 7: Collections and arrays
+### Module 6: Collections and arrays
 - Single-dimensional arrays
 - Multi-dimensional arrays
 - Jagged arrays
@@ -91,7 +79,7 @@
 - Collection initialization
 - Iterating collections
 - Generic vs non-generic collections
-### Module 8: Exception handling
+### Module 7: Exception handling
 - What are exceptions?
 - try, catch and finally
 - Multiple catch blocks
@@ -100,7 +88,7 @@
 - Inner exceptions
 - Exception propagation
 - Best practices for exception handling
-### Module 9: Strings and date handling
+### Module 8: Strings and date handling
 - String manipulation
 - String methods
 - StringBuilder
